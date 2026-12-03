@@ -1,0 +1,4016 @@
+[
+    {
+        "types": [
+            "Normal"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting"
+        ],
+        "0.5x_resist": [],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Fighting"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Bug",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Flying"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Electric",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Bug",
+            "Grass"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Poison"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Bug",
+            "Grass",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Ground"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Water",
+            "Grass",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Rock"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Rock"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Steel",
+            "Water",
+            "Grass"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Fire"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Ground",
+            "Grass"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ghost",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Steel"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Bug",
+            "Steel",
+            "Grass",
+            "Psychic",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Fire"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Rock",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Steel",
+            "Fire",
+            "Grass",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Grass",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Steel",
+            "Fire",
+            "Water",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Grass"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Bug",
+            "Fire",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Steel",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Bug",
+            "Ghost",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Rock",
+            "Steel",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fire",
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Bug",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ghost",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Steel"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Bug",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Fighting"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Flying",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Bug",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Flying"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Electric",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Grass"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground",
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Poison"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Grass",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Ground"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Water",
+            "Grass",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Rock"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost",
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Rock"
+        ],
+        "4x_weak": [
+            "Fighting"
+        ],
+        "2x_weak": [
+            "Ground",
+            "Steel",
+            "Water",
+            "Grass"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Fire"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Bug"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Grass"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting",
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Steel"
+        ],
+        "4x_weak": [
+            "Fighting"
+        ],
+        "2x_weak": [
+            "Ground",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Bug",
+            "Steel",
+            "Grass",
+            "Psychic",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Poison",
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Fire"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Rock",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Steel",
+            "Fire",
+            "Grass",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Grass",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Steel",
+            "Fire",
+            "Water",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Flying",
+            "Poison",
+            "Bug",
+            "Fire",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Steel",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Bug",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Ice"
+        ],
+        "4x_weak": [
+            "Fighting"
+        ],
+        "2x_weak": [
+            "Rock",
+            "Steel",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fire",
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Fighting"
+        ],
+        "2x_weak": [
+            "Bug",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost",
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Normal",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Steel"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ghost",
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Fighting",
+            "Flying"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Electric",
+            "Psychic",
+            "Ice",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Fighting",
+            "Poison"
+        ],
+        "4x_weak": [
+            "Psychic"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Rock",
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Ground"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Water",
+            "Grass",
+            "Psychic",
+            "Ice",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Dark"
+        ],
+        "0.25x_resist": [
+            "Rock"
+        ],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Fighting",
+            "Rock"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Steel",
+            "Water",
+            "Grass",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Poison",
+            "Rock",
+            "Bug",
+            "Fire",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Bug"
+        ],
+        "4x_weak": [
+            "Flying"
+        ],
+        "2x_weak": [
+            "Fire",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Ground",
+            "Bug",
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Ghost",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Rock"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Fighting",
+            "Steel"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Steel",
+            "Grass",
+            "Ice",
+            "Dragon",
+            "Dark"
+        ],
+        "0.25x_resist": [
+            "Rock",
+            "Bug"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Fighting",
+            "Fire"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Ground",
+            "Water",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Steel",
+            "Fire",
+            "Grass",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Grass",
+            "Electric",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Bug",
+            "Steel",
+            "Fire",
+            "Water",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Grass"
+        ],
+        "4x_weak": [
+            "Flying"
+        ],
+        "2x_weak": [
+            "Poison",
+            "Fire",
+            "Psychic",
+            "Ice",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Rock",
+            "Water",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Bug",
+            "Steel",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Ghost",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Rock"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Flying",
+            "Steel",
+            "Fire",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Dragon"
+        ],
+        "4x_weak": [
+            "Fairy"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Psychic",
+            "Ice",
+            "Dragon"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Bug",
+            "Fire",
+            "Water",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fighting",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Fairy"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Flying"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Ghost"
+        ],
+        "0.25x_resist": [
+            "Dark"
+        ],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Fighting",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Steel",
+            "Psychic",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Rock"
+        ],
+        "0.25x_resist": [
+            "Bug",
+            "Dark"
+        ],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Poison"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Electric",
+            "Psychic",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Fighting",
+            "Bug",
+            "Grass"
+        ],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Ground"
+        ],
+        "4x_weak": [
+            "Ice"
+        ],
+        "2x_weak": [
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Bug"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground",
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Rock"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Steel",
+            "Water",
+            "Electric",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Bug",
+            "Fire"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Bug"
+        ],
+        "4x_weak": [
+            "Rock"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Fire",
+            "Electric",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Bug"
+        ],
+        "0.25x_resist": [
+            "Fighting",
+            "Grass"
+        ],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Ghost",
+            "Electric",
+            "Ice",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Grass"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting",
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Steel"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fire",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Steel",
+            "Psychic",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Bug",
+            "Grass"
+        ],
+        "0x_immune": [
+            "Poison",
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Fire"
+        ],
+        "4x_weak": [
+            "Rock"
+        ],
+        "2x_weak": [
+            "Water",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Steel",
+            "Fire",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Bug",
+            "Grass"
+        ],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Water"
+        ],
+        "4x_weak": [
+            "Electric"
+        ],
+        "2x_weak": [
+            "Rock"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Bug",
+            "Steel",
+            "Fire",
+            "Water"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Grass"
+        ],
+        "4x_weak": [
+            "Ice"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Rock",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Water"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Flying",
+            "Bug",
+            "Steel",
+            "Grass"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Ghost",
+            "Electric",
+            "Ice",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Grass",
+            "Psychic"
+        ],
+        "0.25x_resist": [
+            "Fighting"
+        ],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Ice"
+        ],
+        "4x_weak": [
+            "Rock"
+        ],
+        "2x_weak": [
+            "Steel",
+            "Fire",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Grass"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Dragon"
+        ],
+        "4x_weak": [
+            "Ice"
+        ],
+        "2x_weak": [
+            "Rock",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Bug",
+            "Fire",
+            "Water"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": [
+            "Ground"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Electric",
+            "Ice",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ghost",
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Ground",
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Flying",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Rock",
+            "Steel",
+            "Electric",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [
+            "Fighting",
+            "Bug"
+        ],
+        "0x_immune": [
+            "Ground",
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Poison",
+            "Ground"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Water",
+            "Psychic",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Rock",
+            "Bug",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Poison"
+        ],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Poison",
+            "Rock"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Steel",
+            "Water",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Bug",
+            "Fire",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Poison"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Bug"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Fire",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Fighting",
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Ghost",
+            "Psychic",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Grass",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Poison",
+            "Bug"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Poison",
+            "Steel"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Steel",
+            "Ice",
+            "Dragon"
+        ],
+        "0.25x_resist": [
+            "Bug",
+            "Grass",
+            "Fairy"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Poison",
+            "Fire"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Rock",
+            "Water",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Steel",
+            "Fire",
+            "Ice"
+        ],
+        "0.25x_resist": [
+            "Bug",
+            "Grass",
+            "Fairy"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Electric",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Bug",
+            "Steel",
+            "Fire",
+            "Water",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Grass"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Fire",
+            "Psychic",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Water",
+            "Electric",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Electric"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Flying",
+            "Poison",
+            "Bug",
+            "Steel",
+            "Grass",
+            "Electric",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Ghost",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Grass",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Fighting"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Rock",
+            "Steel",
+            "Fire",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Grass",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Psychic",
+            "Ice",
+            "Dragon"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Bug",
+            "Fire",
+            "Water",
+            "Electric"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Poison",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Ghost",
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Poison",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Steel",
+            "Psychic"
+        ],
+        "0.5x_resist": [
+            "Grass",
+            "Dark",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Fighting",
+            "Bug"
+        ],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Rock"
+        ],
+        "4x_weak": [
+            "Water",
+            "Grass"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Steel",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Fire"
+        ],
+        "0.25x_resist": [
+            "Poison"
+        ],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Bug"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Fire",
+            "Water",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Ground"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ghost",
+            "Water",
+            "Grass",
+            "Ice",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Bug"
+        ],
+        "0.25x_resist": [
+            "Poison"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting",
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Steel"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Fire",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Bug",
+            "Steel",
+            "Psychic",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Rock"
+        ],
+        "0x_immune": [
+            "Poison",
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Fire"
+        ],
+        "4x_weak": [
+            "Water"
+        ],
+        "2x_weak": [
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Steel",
+            "Fire",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Water"
+        ],
+        "4x_weak": [
+            "Grass"
+        ],
+        "2x_weak": [],
+        "0.5x_resist": [
+            "Poison",
+            "Rock",
+            "Steel",
+            "Fire"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Grass"
+        ],
+        "4x_weak": [
+            "Ice"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Bug",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Rock"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Water",
+            "Grass",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Poison",
+            "Rock",
+            "Steel"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Bug",
+            "Ghost",
+            "Water",
+            "Grass",
+            "Ice",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Poison",
+            "Rock",
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Steel",
+            "Fire",
+            "Water",
+            "Grass"
+        ],
+        "0.5x_resist": [
+            "Poison"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Dragon"
+        ],
+        "4x_weak": [
+            "Ice"
+        ],
+        "2x_weak": [
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Rock",
+            "Fire"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Bug",
+            "Water",
+            "Grass",
+            "Ice",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Rock",
+            "Ghost",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric",
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Ground",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Steel",
+            "Water",
+            "Grass",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Rock",
+            "Bug",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Electric",
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Rock",
+            "Bug"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Steel",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Poison"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Ghost",
+            "Steel",
+            "Water",
+            "Grass",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Bug",
+            "Fire"
+        ],
+        "0.25x_resist": [
+            "Poison"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Rock",
+            "Steel"
+        ],
+        "4x_weak": [
+            "Fighting",
+            "Ground"
+        ],
+        "2x_weak": [
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Rock",
+            "Bug",
+            "Psychic",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Normal",
+            "Flying"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Rock",
+            "Fire"
+        ],
+        "4x_weak": [
+            "Ground",
+            "Water"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Rock"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Bug",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Fire"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Water"
+        ],
+        "4x_weak": [
+            "Grass"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Ice"
+        ],
+        "0.25x_resist": [
+            "Fire"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Grass"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Bug",
+            "Steel",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Electric"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Water",
+            "Grass"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Poison",
+            "Fire",
+            "Electric"
+        ],
+        "0.25x_resist": [
+            "Flying"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Bug",
+            "Ghost",
+            "Steel",
+            "Water",
+            "Grass",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Fire",
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Ice"
+        ],
+        "4x_weak": [
+            "Fighting",
+            "Steel"
+        ],
+        "2x_weak": [
+            "Ground",
+            "Rock",
+            "Water",
+            "Grass"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Steel",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Electric"
+        ],
+        "0.25x_resist": [
+            "Fire"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Rock",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Fighting"
+        ],
+        "2x_weak": [
+            "Ground",
+            "Bug",
+            "Steel",
+            "Water",
+            "Grass",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Poison",
+            "Ghost",
+            "Fire",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Rock",
+            "Fairy"
+        ],
+        "4x_weak": [
+            "Steel"
+        ],
+        "2x_weak": [
+            "Ground",
+            "Water",
+            "Grass"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Bug",
+            "Fire",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Bug",
+            "Ghost"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Ghost",
+            "Fire",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Ground",
+            "Bug",
+            "Grass"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Bug",
+            "Steel"
+        ],
+        "4x_weak": [
+            "Fire"
+        ],
+        "2x_weak": [],
+        "0.5x_resist": [
+            "Normal",
+            "Bug",
+            "Steel",
+            "Psychic",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Bug",
+            "Fire"
+        ],
+        "4x_weak": [
+            "Rock"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Bug",
+            "Steel",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug",
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Ground",
+            "Steel",
+            "Water",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug",
+            "Grass"
+        ],
+        "4x_weak": [
+            "Flying",
+            "Fire"
+        ],
+        "2x_weak": [
+            "Poison",
+            "Rock",
+            "Bug",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Water",
+            "Electric"
+        ],
+        "0.25x_resist": [
+            "Ground",
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Steel",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Bug",
+            "Ghost",
+            "Fire",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Grass",
+            "Psychic"
+        ],
+        "0.25x_resist": [
+            "Fighting"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug",
+            "Ice"
+        ],
+        "4x_weak": [
+            "Rock",
+            "Fire"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Steel"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Grass",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Ground",
+            "Water",
+            "Electric"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Bug",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Rock",
+            "Bug",
+            "Fire",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Ghost",
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Bug",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Rock",
+            "Steel",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Bug",
+            "Grass",
+            "Dark"
+        ],
+        "0.25x_resist": [
+            "Fighting"
+        ],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Steel"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Ghost",
+            "Fire",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Rock",
+            "Steel",
+            "Grass",
+            "Psychic",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting",
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Fire"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Rock",
+            "Ghost",
+            "Water",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Steel",
+            "Fire",
+            "Grass",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ghost",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Steel",
+            "Fire",
+            "Water",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Grass"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Ghost",
+            "Fire",
+            "Ice",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Ghost",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Poison",
+            "Bug",
+            "Steel",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Psychic"
+        ],
+        "4x_weak": [
+            "Ghost",
+            "Dark"
+        ],
+        "2x_weak": [],
+        "0.5x_resist": [
+            "Poison",
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Ghost",
+            "Steel",
+            "Fire",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ghost",
+            "Ice",
+            "Dragon",
+            "Dark",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Poison",
+            "Bug",
+            "Fire",
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Poison"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Normal",
+            "Fighting",
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Ghost",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ghost",
+            "Steel"
+        ],
+        "0.5x_resist": [],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Normal",
+            "Fighting",
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Fire"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Psychic",
+            "Dragon"
+        ],
+        "0.25x_resist": [
+            "Bug",
+            "Steel",
+            "Grass",
+            "Ice",
+            "Fairy"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Bug",
+            "Water",
+            "Psychic",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Steel",
+            "Ice"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Grass"
+        ],
+        "4x_weak": [
+            "Fire"
+        ],
+        "2x_weak": [
+            "Fighting"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Rock",
+            "Steel",
+            "Water",
+            "Electric",
+            "Psychic",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Electric"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Rock",
+            "Bug",
+            "Grass",
+            "Electric",
+            "Psychic",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Flying",
+            "Steel"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Ghost",
+            "Fire",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Steel",
+            "Grass",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Psychic"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Ice"
+        ],
+        "4x_weak": [
+            "Fighting",
+            "Fire"
+        ],
+        "2x_weak": [
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Bug",
+            "Grass",
+            "Psychic",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Ice"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Bug",
+            "Steel",
+            "Water",
+            "Electric",
+            "Psychic"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": [
+            "Poison"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Fighting"
+        ],
+        "2x_weak": [
+            "Ground",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Ghost",
+            "Steel",
+            "Grass",
+            "Ice",
+            "Dragon",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Poison",
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Steel",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Normal",
+            "Flying",
+            "Rock",
+            "Grass",
+            "Psychic",
+            "Ice",
+            "Dark",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Poison",
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Fire",
+            "Water"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Rock",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Steel",
+            "Fire",
+            "Ice"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fire",
+            "Grass"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Rock"
+        ],
+        "0.5x_resist": [
+            "Steel",
+            "Electric",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fire",
+            "Electric"
+        ],
+        "4x_weak": [
+            "Ground"
+        ],
+        "2x_weak": [
+            "Rock",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Bug",
+            "Fire",
+            "Grass",
+            "Electric",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Steel"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fire",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Rock",
+            "Ghost",
+            "Water",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Steel",
+            "Fire",
+            "Grass",
+            "Psychic",
+            "Ice",
+            "Fairy"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fire",
+            "Ice"
+        ],
+        "4x_weak": [
+            "Rock"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Grass",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Ice"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fire",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Rock",
+            "Dragon"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Steel",
+            "Electric"
+        ],
+        "0.25x_resist": [
+            "Fire",
+            "Grass"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Fire",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Rock",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Ghost",
+            "Steel",
+            "Fire",
+            "Grass",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Fire",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Ground",
+            "Rock",
+            "Water"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Fire",
+            "Grass",
+            "Ice",
+            "Dark",
+            "Fairy"
+        ],
+        "0.25x_resist": [
+            "Bug"
+        ],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Water",
+            "Grass"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Bug"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Steel"
+        ],
+        "0.25x_resist": [
+            "Water"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Water",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Grass"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Fire",
+            "Water",
+            "Ice"
+        ],
+        "0.25x_resist": [
+            "Steel"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Water",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Bug",
+            "Ghost",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Steel",
+            "Fire",
+            "Water",
+            "Psychic",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Water",
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Rock",
+            "Grass",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Water"
+        ],
+        "0.25x_resist": [
+            "Ice"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Water",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Steel"
+        ],
+        "0.25x_resist": [
+            "Fire",
+            "Water"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Water",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Bug",
+            "Grass",
+            "Electric",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ghost",
+            "Steel",
+            "Fire",
+            "Water",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Water",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Grass",
+            "Electric"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Bug",
+            "Fire",
+            "Water",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Grass",
+            "Electric"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Bug",
+            "Fire",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Steel",
+            "Water",
+            "Grass"
+        ],
+        "0.25x_resist": [
+            "Electric"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Grass",
+            "Psychic"
+        ],
+        "4x_weak": [
+            "Bug"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Ghost",
+            "Fire",
+            "Ice",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Ground",
+            "Water",
+            "Grass",
+            "Electric",
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Grass",
+            "Ice"
+        ],
+        "4x_weak": [
+            "Fire"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Flying",
+            "Poison",
+            "Rock",
+            "Bug",
+            "Steel"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Grass",
+            "Dragon"
+        ],
+        "4x_weak": [
+            "Ice"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Poison",
+            "Bug",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ground"
+        ],
+        "0.25x_resist": [
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Grass",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Bug"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Flying",
+            "Poison",
+            "Fire",
+            "Ice",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ground",
+            "Ghost",
+            "Water",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Grass",
+            "Fairy"
+        ],
+        "4x_weak": [
+            "Poison"
+        ],
+        "2x_weak": [
+            "Flying",
+            "Steel",
+            "Fire",
+            "Ice"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Ground",
+            "Water",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Electric",
+            "Psychic"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Bug",
+            "Ghost",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Flying",
+            "Steel",
+            "Electric",
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Electric",
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Rock",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Electric",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Electric",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Ground",
+            "Ice",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Steel",
+            "Fire",
+            "Water",
+            "Grass"
+        ],
+        "0.25x_resist": [
+            "Electric"
+        ],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Electric",
+            "Dark"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Ground",
+            "Bug",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Flying",
+            "Ghost",
+            "Steel",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Electric",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Ground"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Flying",
+            "Bug",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Psychic",
+            "Ice"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Rock",
+            "Bug",
+            "Ghost",
+            "Steel",
+            "Fire",
+            "Dark"
+        ],
+        "0.5x_resist": [
+            "Psychic",
+            "Ice"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Psychic",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Bug",
+            "Ghost",
+            "Ice",
+            "Dragon",
+            "Dark",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Fire",
+            "Water",
+            "Grass",
+            "Electric",
+            "Psychic"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Psychic",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Bug"
+        ],
+        "2x_weak": [
+            "Fairy"
+        ],
+        "0.5x_resist": [],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Psychic",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Ghost",
+            "Steel"
+        ],
+        "0.5x_resist": [
+            "Psychic"
+        ],
+        "0.25x_resist": [
+            "Fighting"
+        ],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Ice",
+            "Dragon"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Fighting",
+            "Rock",
+            "Steel",
+            "Dragon",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Water",
+            "Grass",
+            "Electric"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": []
+    },
+    {
+        "types": [
+            "Ice",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Fighting"
+        ],
+        "2x_weak": [
+            "Rock",
+            "Bug",
+            "Steel",
+            "Fire",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ghost",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Ice",
+            "Fairy"
+        ],
+        "4x_weak": [
+            "Steel"
+        ],
+        "2x_weak": [
+            "Poison",
+            "Rock",
+            "Fire"
+        ],
+        "0.5x_resist": [
+            "Bug",
+            "Ice",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Dragon",
+            "Dark"
+        ],
+        "4x_weak": [
+            "Fairy"
+        ],
+        "2x_weak": [
+            "Fighting",
+            "Bug",
+            "Ice",
+            "Dragon"
+        ],
+        "0.5x_resist": [
+            "Ghost",
+            "Fire",
+            "Water",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Psychic"
+        ]
+    },
+    {
+        "types": [
+            "Dragon",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Steel",
+            "Ice",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Fighting",
+            "Bug",
+            "Fire",
+            "Water",
+            "Grass",
+            "Electric",
+            "Dark"
+        ],
+        "0.25x_resist": [],
+        "0x_immune": [
+            "Dragon"
+        ]
+    },
+    {
+        "types": [
+            "Dark",
+            "Fairy"
+        ],
+        "4x_weak": [],
+        "2x_weak": [
+            "Poison",
+            "Steel",
+            "Fairy"
+        ],
+        "0.5x_resist": [
+            "Ghost"
+        ],
+        "0.25x_resist": [
+            "Dark"
+        ],
+        "0x_immune": [
+            "Psychic",
+            "Dragon"
+        ]
+    }
+]

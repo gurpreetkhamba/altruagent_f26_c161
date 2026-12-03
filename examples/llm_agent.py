@@ -61,6 +61,7 @@ Configuration (environment or the starter's gitignored ``.env``):
 
 from __future__ import annotations
 
+
 import inspect
 import json
 import time
@@ -79,6 +80,7 @@ from altruagent import (
 from examples.llm import hok, pokemon, redalert
 from examples.llm.base import AdapterFactory, Choice, InvalidChoice, UnsupportedStructuredAction, object_schema
 from examples.llm.providers import LLMProvider, ProviderError, provider_from_env
+
 
 # Structured-action adapters, by template type. A future game that needs one
 # adds its module's adapters here; ordinary-action games need nothing.
@@ -327,6 +329,7 @@ def _is_template(action: LegalAction) -> bool:
     return isinstance(template, dict) and (template.get("type") == action.action_id or "instructions" in template)
 
 
+
 def _discrete_choice(legal_actions: list[LegalAction]) -> Choice:
     by_id = {action.action_id: action for action in legal_actions}
 
@@ -338,11 +341,31 @@ def _discrete_choice(legal_actions: list[LegalAction]) -> Choice:
 
     return Choice(
         kind="choose_action",
-        prompt={"legal_actions": [{"action_id": a.action_id, "label": a.label} for a in legal_actions]},
+        prompt={
+            "legal_actions": [
+                {"action_id": a.action_id, "label": a.label}
+                for a in legal_actions
+            ],
+            "instructions": (
+                "DRAFT STRATEGY: "
+                "Evaluate each available Pokémon based on its stats, typing, abilities, "
+                "available moves, and usefulness in doubles battles. "
+                "Consider the Pokémon already drafted by your team. "
+                "Prioritize Pokémon that complement your existing roster and provide "
+                "missing offensive coverage, defensive resistances, or useful support. "
+                "Consider the opponent's previously drafted Pokémon and prioritize picks "
+                "that can counter their likely strategies. "
+                "Do not simply select the Pokémon with the highest base stats. "
+                "Value versatility and team synergy over individual strength. "
+                "Do not repeatedly draft Pokémon that fill the same role when other useful "
+                "roles are missing."
+            ),
+        },
         schema=object_schema({"action_id": {"type": "string", "enum": list(by_id)}}),
         build=build,
         fallback=lambda: legal_actions[0],
     )
+
 
 
 def _message_choice(state: GameState, *, requests_left: int) -> Choice:
